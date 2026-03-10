@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "injoysound",
+=======
+  "name": "injoy-sound-portfolio",
+>>>>>>> 7fd465714007a102befb5104971ff1c4f1d12c52
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -13,7 +17,11 @@
     "@tailwindcss/vite": "^4.2.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+<<<<<<< HEAD
     "react-icons": "^5.5.0",
+=======
+    "react-router-dom": "^7.13.1",
+>>>>>>> 7fd465714007a102befb5104971ff1c4f1d12c52
     "tailwindcss": "^4.2.1"
   },
   "devDependencies": {
